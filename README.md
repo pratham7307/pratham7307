@@ -1,49 +1,76 @@
-<img src="masterhead.gif" alt="MasterHead" width="100%" />
+Hi, I'm Pratham Rai 👋
 
-# <h1 align="center">👋 Hello, I'm Pratham Rai</h1>
+Aspiring Software Development Engineer | Java Developer
 
-<h3 align="center">🎯 Passionate Developer | Curious Learner | Tech Explorer</h3>
+🎓 Third-year B.Tech Computer Science Engineering student at GLA University.
 
-## 🚀 About Me
-- 🎓 Student at [GLA University]
-- 💻 Skilled in C,Python, Java, SQL, HTML/CSS
-- 🔍 Exploring database design, Full Stack Development(MERN) & financial tools
-- 📘 Inspired by "Rich Dad, Poor Dad"—building cashflow projects
+💻 Interested in software development, problem-solving, backend engineering and building practical applications.
 
-## 🛠️ Tech Stack
-- 💾 SQL (Oracle), Schema Design
-- 🐍 Python & ☕ Java for algorithms and pattern generation
-- 🌐 HTML/CSS for personal web projects
+🧠 Currently strengthening my Data Structures & Algorithms skills using Java.
 
-## 📂 Featured Projects
-- 🔹 **Pattern Generator** → Python/Java logic-based visual tool
-- 🔹 **Financial Tracker** → SQL + Python for personal budgeting
-- 🔹 **Personal Webpage** → HTML/CSS CV-style portfolio
-- 🔹 **Student Grade Tracker** → Java + Swing tool used
+🚀 Technical Skills
 
-## 🎯 Goals
-- 📊 Master full-stack development
-- 🧠 Deepen understanding of Algorithms and Data Structure
-- 🤝 Collaborate on open-source tools for learners
+Languages
+
+- Java
+- JavaScript
+
+Backend Development
+
+- Spring Boot
+- JSP & Servlets
+- JDBC
+
+Frontend Development
+
+- HTML
+- CSS
+- React.js
+
+Database
+
+- SQL
+
+Core Concepts
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Software Testing Fundamentals
+
+💼 Experience
+
+Java Intern – ValueFirst
+June 2026 – July 2026
+
+Worked on a Vehicle Rental Management System using Java web technologies.
+
+🛠️ Featured Projects
+
+1. Vehicle Rental Management System
+
+A Java-based web application featuring administrator and customer login, vehicle management, booking, cancellation and availability checking.
+
+Technologies: Java, JSP, Servlets, JDBC, MySQL.
+
+"View Repository" (ADD_REPOSITORY_URL)
+
+2. AI-Powered Finance Management System
+
+An application combining finance management with AI-powered functionality.
+
+Technologies: To be updated.
+
+"View Repository" (ADD_REPOSITORY_URL)
+
+📚 Currently Learning
+
+- Advanced Data Structures & Algorithms
+- Spring Boot
+- Backend Development
+- Problem Solving
+
+🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/pratham-rai-92a446327/
+- GitHub: https://github.com/pratham7307
   
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pratham7307&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratham7307&layout=compact&theme=radical" alt="Top Languages" />
-  <img src="https://streak-stats.demolab.com/?user=pratham7307&theme=radical" alt="GitHub Streak" />
-</p>
-
-## ✨ Fun Facts
-- 🎧 Debugging is faster with music
-- 🧩 Loves solving mathematical puzzles
-- 📚 Always learning something new
-- 🧠 Love Solving Pattern
-
-## 🤝 Let’s Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pratham-rai-92a446327?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B7q8WHbqRT1inH5EH0XGEWA%3D%3D"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mraipratham8957@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-> “Simplicity is the soul of efficiency.” – Austin Freeman
